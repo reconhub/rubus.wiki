@@ -4,3 +4,4 @@ Things that we might need:
 * risers for displays(?)
 * heatsinks?
 * case with better heat removal/ventilation
+* powerbank
