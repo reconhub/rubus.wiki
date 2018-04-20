@@ -5,3 +5,4 @@ Things that we might need:
 * heatsinks?
 * case with better heat removal/ventilation
 * powerbank
+* microusb-to-usb converters
