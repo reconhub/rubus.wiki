@@ -1,2 +1,3 @@
 - vault for passwords
 - image builder
+  - see https://github.com/RPi-Distro/pi-gen
