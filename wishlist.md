@@ -5,4 +5,6 @@ Things that we might need:
 * heatsinks?
 * case with better heat removal/ventilation
 * powerbank
-* microusb-to-usb converters
+* microsd-to-usb converters
+* multi disk writers (both microsd and usb) (hardware sd duplicators are super expensive though)
+* hardware on/off switches that do a proper soft shutdown/restart
