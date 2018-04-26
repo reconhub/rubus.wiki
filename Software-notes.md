@@ -4,3 +4,5 @@
 - WPA Enterprise
   - https://raspberrypi.stackexchange.com/questions/43359/connecting-to-universities-wpa2-enterprise-wifi-network
   - https://gist.github.com/chatchavan/3c58511e3d48f478b0c2
+- Networking
+  - https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md#internet-sharing
