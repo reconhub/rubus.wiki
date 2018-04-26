@@ -8,3 +8,4 @@ Things that we might need:
 * microsd-to-usb converters
 * multi disk writers (both microsd and usb) (hardware sd duplicators are super expensive though)
 * hardware on/off switches that do a proper soft shutdown/restart
+* e-ink displays
