@@ -1,6 +1,7 @@
 - vault for passwords
 - image builder
   - see https://github.com/RPi-Distro/pi-gen
+  - https://github.com/solo-io/packer-builder-arm-image
 - WPA Enterprise
   - https://raspberrypi.stackexchange.com/questions/43359/connecting-to-universities-wpa2-enterprise-wifi-network
   - https://gist.github.com/chatchavan/3c58511e3d48f478b0c2
