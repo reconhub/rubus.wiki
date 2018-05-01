@@ -8,3 +8,8 @@
 - Networking
   - https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md#internet-sharing
 - Create arm binaries for R?
+  - https://pmateusz.github.io/linux/2017/06/30/linux-secure-apt-repository.html 
+  - https://wiki.debian.org/DebianRepository/SetupWithReprepro
+  - https://cran.r-project.org/bin/linux/ubuntu/README.html
+  - https://wiki.debian.org/BuildingTutorial
+  - https://wiki.debian.org/DebianRepository/Setup
