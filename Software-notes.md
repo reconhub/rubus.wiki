@@ -13,3 +13,4 @@
   - https://cran.r-project.org/bin/linux/ubuntu/README.html
   - https://wiki.debian.org/BuildingTutorial
   - https://wiki.debian.org/DebianRepository/Setup
+  - https://launchpad.net/~marutter/+archive/ubuntu/c2d4u
